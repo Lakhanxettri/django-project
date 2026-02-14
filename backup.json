@@ -1,0 +1,2760 @@
+[
+    {
+        "model": "management.restaurant",
+        "pk": 1,
+        "fields": {
+            "name": "The Newest cafe and Resturant",
+            "address": "kathmandu,Nepal",
+            "phone": "9865738293",
+            "email": "thephone123@gmail.com",
+            "is_active": true
+        }
+    },
+    {
+        "model": "management.restaurant",
+        "pk": 2,
+        "fields": {
+            "name": "The Oldest cafe and Resturant",
+            "address": "Lalitpur,Kathmandu",
+            "phone": "986745637",
+            "email": "thegod123@gmail.com",
+            "is_active": false
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 2,
+        "fields": {
+            "name": "cookiees"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 3,
+        "fields": {
+            "name": "fish"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 4,
+        "fields": {
+            "name": "Shower Fixtures"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 6,
+        "fields": {
+            "name": "Salsas"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 7,
+        "fields": {
+            "name": "kurkure"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 8,
+        "fields": {
+            "name": "Desserts"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 9,
+        "fields": {
+            "name": "Lighting & Lamps"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 11,
+        "fields": {
+            "name": "Dips and Spreads"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 13,
+        "fields": {
+            "name": "Vegetables"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 14,
+        "fields": {
+            "name": "Frozen Meal Kits"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 15,
+        "fields": {
+            "name": "Vegetable Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 18,
+        "fields": {
+            "name": "chips"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 19,
+        "fields": {
+            "name": "abc"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 20,
+        "fields": {
+            "name": "icecream"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 21,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 22,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 23,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 24,
+        "fields": {
+            "name": "Office"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 25,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 26,
+        "fields": {
+            "name": "Food - Spices"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 27,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 28,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 29,
+        "fields": {
+            "name": "Garden"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 30,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 31,
+        "fields": {
+            "name": "Food - Soups"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 32,
+        "fields": {
+            "name": "Food - Meat"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 33,
+        "fields": {
+            "name": "Food - Soups"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 34,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 35,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 36,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 37,
+        "fields": {
+            "name": "Food - Soups"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 38,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 39,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 40,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 41,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 42,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 43,
+        "fields": {
+            "name": "Food - Produce"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 44,
+        "fields": {
+            "name": "Food - Dairy"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 45,
+        "fields": {
+            "name": "Home Security"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 46,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 47,
+        "fields": {
+            "name": "Office"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 48,
+        "fields": {
+            "name": "Food - Frozen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 49,
+        "fields": {
+            "name": "Food - Meat"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 50,
+        "fields": {
+            "name": "Garden"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 51,
+        "fields": {
+            "name": "Food - Frozen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 52,
+        "fields": {
+            "name": "Food - Dairy"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 53,
+        "fields": {
+            "name": "Food - Prepared Meals"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 54,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 55,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 56,
+        "fields": {
+            "name": "Food - Dried Fruits"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 57,
+        "fields": {
+            "name": "Clothing - Footwear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 58,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 59,
+        "fields": {
+            "name": "Food - Baking"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 60,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 61,
+        "fields": {
+            "name": "Tools"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 62,
+        "fields": {
+            "name": "Food - Grains"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 63,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 64,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 65,
+        "fields": {
+            "name": "Clothing - Dresses"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 66,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 67,
+        "fields": {
+            "name": "Clothing - Bottoms"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 68,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 69,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 70,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 71,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 72,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 73,
+        "fields": {
+            "name": "Automotive"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 74,
+        "fields": {
+            "name": "Clothing - Outerwear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 75,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 76,
+        "fields": {
+            "name": "Automotive"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 77,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 78,
+        "fields": {
+            "name": "Food - Grains"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 79,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 80,
+        "fields": {
+            "name": "Art Supplies"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 81,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 82,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 83,
+        "fields": {
+            "name": "Electronics"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 84,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 85,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 86,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 87,
+        "fields": {
+            "name": "Food - Frozen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 88,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 89,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 90,
+        "fields": {
+            "name": "Food - Pantry"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 91,
+        "fields": {
+            "name": "Electronics"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 92,
+        "fields": {
+            "name": "Home Appliances"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 93,
+        "fields": {
+            "name": "Food - Meat Alternatives"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 94,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 95,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 96,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 97,
+        "fields": {
+            "name": "Food - Frozen Meals"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 98,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 99,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 100,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 101,
+        "fields": {
+            "name": "Sports"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 102,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 103,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 104,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 105,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 106,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 107,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 108,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 109,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 110,
+        "fields": {
+            "name": "Home Appliances"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 111,
+        "fields": {
+            "name": "Food - Baking"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 112,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 113,
+        "fields": {
+            "name": "Office"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 114,
+        "fields": {
+            "name": "Electronics"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 115,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 116,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 117,
+        "fields": {
+            "name": "Clothing - Activewear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 118,
+        "fields": {
+            "name": "Clothing - Shirts"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 119,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 120,
+        "fields": {
+            "name": "Electronics"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 121,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 122,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 123,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 124,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 125,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 126,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 127,
+        "fields": {
+            "name": "Food - Baked Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 128,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 129,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 130,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 131,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 132,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 133,
+        "fields": {
+            "name": "Electronics"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 134,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 135,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 136,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 137,
+        "fields": {
+            "name": "Furniture"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 138,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 139,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 140,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 141,
+        "fields": {
+            "name": "Food - Meat"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 142,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 143,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 144,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 145,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 146,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 147,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 148,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 149,
+        "fields": {
+            "name": "Clothing - Outerwear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 150,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 151,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 152,
+        "fields": {
+            "name": "Food - Baking"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 153,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 154,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 155,
+        "fields": {
+            "name": "Clothing - Footwear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 156,
+        "fields": {
+            "name": "Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 157,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 158,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 159,
+        "fields": {
+            "name": "Food - Soups"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 160,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 161,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 162,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 163,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 164,
+        "fields": {
+            "name": "Clothing - Footwear"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 165,
+        "fields": {
+            "name": "Food - Bakery"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 166,
+        "fields": {
+            "name": "Food - Produce"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 167,
+        "fields": {
+            "name": "Food - Vegetarian"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 168,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 169,
+        "fields": {
+            "name": "Food - Prepared Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 170,
+        "fields": {
+            "name": "Fitness"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 171,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 172,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 173,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 174,
+        "fields": {
+            "name": "Clothing - Accessories"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 175,
+        "fields": {
+            "name": "Food - Dairy"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 176,
+        "fields": {
+            "name": "Clothing - Dresses"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 177,
+        "fields": {
+            "name": "Toys"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 178,
+        "fields": {
+            "name": "Food - Spreads"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 179,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 180,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 181,
+        "fields": {
+            "name": "Food - Sauces"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 182,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 183,
+        "fields": {
+            "name": "Food - Breakfast"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 184,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 185,
+        "fields": {
+            "name": "Food - Dairy"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 186,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 187,
+        "fields": {
+            "name": "Food - Grains"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 188,
+        "fields": {
+            "name": "Food - Prepared Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 189,
+        "fields": {
+            "name": "Food - Soups"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 190,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 191,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 192,
+        "fields": {
+            "name": "Outdoor"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 193,
+        "fields": {
+            "name": "Food - Grains"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 194,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 195,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 196,
+        "fields": {
+            "name": "Food - Meat"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 197,
+        "fields": {
+            "name": "Food - Snacks"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 198,
+        "fields": {
+            "name": "Food - Sauces"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 199,
+        "fields": {
+            "name": "Food - Meat"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 200,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 201,
+        "fields": {
+            "name": "Home"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 202,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 203,
+        "fields": {
+            "name": "Food - Baking"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 204,
+        "fields": {
+            "name": "Health"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 205,
+        "fields": {
+            "name": "Baby"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 206,
+        "fields": {
+            "name": "Food - Pasta"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 207,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 208,
+        "fields": {
+            "name": "Food - Produce"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 209,
+        "fields": {
+            "name": "Food - Beverages"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 210,
+        "fields": {
+            "name": "Clothing"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 211,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 212,
+        "fields": {
+            "name": "Pets"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 213,
+        "fields": {
+            "name": "Food - Frozen Meals"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 214,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 215,
+        "fields": {
+            "name": "Food - Seafood"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 216,
+        "fields": {
+            "name": "Food - Frozen Foods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 217,
+        "fields": {
+            "name": "Garden"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 218,
+        "fields": {
+            "name": "Food - Canned Goods"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 219,
+        "fields": {
+            "name": "Kitchen"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 220,
+        "fields": {
+            "name": "Food - Condiments"
+        }
+    },
+    {
+        "model": "management.category",
+        "pk": 221,
+        "fields": {
+            "name": "post using postman"
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 510,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Protein",
+            "price": "193.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 511,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Fitness",
+            "price": "173.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 512,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Breakfast",
+            "price": "769.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 513,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Outdoor",
+            "price": "203.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 514,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Pets",
+            "price": "849.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 515,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Electronics",
+            "price": "573.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 516,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Condiments",
+            "price": "881.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 517,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Spices",
+            "price": "541.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 518,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Meat",
+            "price": "801.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 519,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Baking",
+            "price": "744.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 520,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Sauces",
+            "price": "750.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 521,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Grains",
+            "price": "531.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 522,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Travel",
+            "price": "430.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 523,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Kitchen",
+            "price": "825.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 524,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Canned Goods",
+            "price": "376.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 525,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Clothing - Accessories",
+            "price": "802.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 526,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Snacks",
+            "price": "660.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 527,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Kitchen",
+            "price": "903.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 528,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Bakery",
+            "price": "636.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 529,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Breakfast",
+            "price": "441.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 530,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Snacks",
+            "price": "407.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 531,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Office",
+            "price": "851.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 532,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Clothing - Bottoms",
+            "price": "206.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 533,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Grains",
+            "price": "167.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 534,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Health",
+            "price": "170.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 535,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Gaming",
+            "price": "343.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 536,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Garden",
+            "price": "785.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 537,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Kitchen",
+            "price": "966.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 538,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Accessories",
+            "price": "501.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 539,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Electronics",
+            "price": "196.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 540,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Produce",
+            "price": "609.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 541,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Toys",
+            "price": "942.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 542,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Safety",
+            "price": "477.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 543,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Frozen Foods",
+            "price": "630.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 544,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Baking",
+            "price": "306.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 545,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Condiments",
+            "price": "558.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 546,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Pets",
+            "price": "680.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 547,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Salads",
+            "price": "918.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 548,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Snacks",
+            "price": "942.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 549,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Safety",
+            "price": "367.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 550,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Food - Bakery",
+            "price": "209.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 551,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Outdoor",
+            "price": "477.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 552,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Cereal",
+            "price": "356.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 553,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Frozen Foods",
+            "price": "625.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 554,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Books",
+            "price": "826.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 555,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Computers",
+            "price": "216.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 556,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Toys",
+            "price": "887.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 557,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Kitchen",
+            "price": "532.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 558,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Automotive",
+            "price": "569.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 559,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Kitchen",
+            "price": "311.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 560,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Condiments",
+            "price": "612.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 561,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Automotive",
+            "price": "628.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 562,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Soups",
+            "price": "354.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 563,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Breakfast",
+            "price": "487.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 564,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Health Foods",
+            "price": "876.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 565,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Health",
+            "price": "917.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 566,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Condiments",
+            "price": "272.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 567,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Spices",
+            "price": "507.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 568,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Home",
+            "price": "738.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 569,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Food - Baking",
+            "price": "915.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 570,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Produce",
+            "price": "970.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 571,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Spreads",
+            "price": "274.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 572,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Audio",
+            "price": "725.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 573,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Office",
+            "price": "619.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 574,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Kitchen",
+            "price": "613.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 575,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Condiments",
+            "price": "429.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 576,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Health",
+            "price": "963.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 577,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Home",
+            "price": "618.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 578,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food - Baking Goods",
+            "price": "596.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 579,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Snacks",
+            "price": "567.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 580,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Food - Condiments",
+            "price": "413.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 581,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Garden",
+            "price": "149.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 582,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Snacks",
+            "price": "824.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 583,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Home",
+            "price": "102.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 584,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Computers",
+            "price": "116.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 585,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Clothing - Tops",
+            "price": "731.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 586,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Fitness",
+            "price": "433.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 587,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Home",
+            "price": "264.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 588,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Pets",
+            "price": "751.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 589,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Toys",
+            "price": "964.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 590,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Frozen Meals",
+            "price": "217.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 591,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Food - Snacks",
+            "price": "114.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 592,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Smart Home",
+            "price": "557.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 593,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Snacks",
+            "price": "282.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 594,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Seafood",
+            "price": "243.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 595,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Condiments",
+            "price": "568.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 596,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Outdoor",
+            "price": "785.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 597,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Clothing - Shoes",
+            "price": "853.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 598,
+        "fields": {
+            "restaurant": 2,
+            "category": 4,
+            "name": "Clothing - Loungewear",
+            "price": "714.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 599,
+        "fields": {
+            "restaurant": 1,
+            "category": 2,
+            "name": "Food - Snacks",
+            "price": "832.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 600,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Food - Frozen Desserts",
+            "price": "832.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 601,
+        "fields": {
+            "restaurant": 2,
+            "category": 2,
+            "name": "Home",
+            "price": "531.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 602,
+        "fields": {
+            "restaurant": 1,
+            "category": 4,
+            "name": "Food",
+            "price": "248.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 603,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Condiments",
+            "price": "835.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 604,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Garden",
+            "price": "288.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 605,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Baked Goods",
+            "price": "995.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 606,
+        "fields": {
+            "restaurant": 1,
+            "category": 3,
+            "name": "Food - Nuts",
+            "price": "989.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 607,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Gaming",
+            "price": "989.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 608,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Grains",
+            "price": "461.00",
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.menuitem",
+        "pk": 609,
+        "fields": {
+            "restaurant": 2,
+            "category": 3,
+            "name": "Food - Condiments",
+            "price": "223.00",
+            "is_available": false
+        }
+    },
+    {
+        "model": "management.table",
+        "pk": 1,
+        "fields": {
+            "table_number": 7,
+            "capacity": 8,
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.table",
+        "pk": 8,
+        "fields": {
+            "table_number": 17,
+            "capacity": 7,
+            "is_available": true
+        }
+    },
+    {
+        "model": "management.customer",
+        "pk": 1,
+        "fields": {
+            "name": "lakhan",
+            "phone": "9769900375",
+            "email": "itsmeyourcrush2061@gmail.con"
+        }
+    },
+    {
+        "model": "management.customer",
+        "pk": 2,
+        "fields": {
+            "name": "arun",
+            "phone": "9841735751",
+            "email": "aruntitara979@gmail.com"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 1,
+        "fields": {
+            "restaurant": 1,
+            "table": 1,
+            "customer": 1,
+            "created_by": 1,
+            "created_at": "2026-01-31T15:18:00.303Z",
+            "status": "PAID"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 2,
+        "fields": {
+            "restaurant": 1,
+            "table": null,
+            "customer": 2,
+            "created_by": 1,
+            "created_at": "2026-01-31T15:25:47.924Z",
+            "status": "PREPARING"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 3,
+        "fields": {
+            "restaurant": 1,
+            "table": 8,
+            "customer": 1,
+            "created_by": 1,
+            "created_at": "2026-02-04T18:26:44.072Z",
+            "status": "PREPARING"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 6,
+        "fields": {
+            "restaurant": 2,
+            "table": 1,
+            "customer": 2,
+            "created_by": null,
+            "created_at": "2026-02-04T19:21:21.138Z",
+            "status": "SERVED"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 8,
+        "fields": {
+            "restaurant": 1,
+            "table": 8,
+            "customer": 1,
+            "created_by": null,
+            "created_at": "2026-02-04T19:24:46.073Z",
+            "status": "PENDING"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 9,
+        "fields": {
+            "restaurant": 1,
+            "table": 1,
+            "customer": 1,
+            "created_by": null,
+            "created_at": "2026-02-10T17:43:23.662Z",
+            "status": "PREPARING"
+        }
+    },
+    {
+        "model": "management.order",
+        "pk": 10,
+        "fields": {
+            "restaurant": 1,
+            "table": 1,
+            "customer": 1,
+            "created_by": null,
+            "created_at": "2026-02-10T17:43:29.996Z",
+            "status": "PREPARING"
+        }
+    },
+    {
+        "model": "management.payment",
+        "pk": 1,
+        "fields": {
+            "order": 2,
+            "payment_method": "CASH",
+            "amount": "100.00",
+            "paid_at": "2026-01-31T15:26:03.892Z",
+            "is_successful": true
+        }
+    }
+]
